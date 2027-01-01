@@ -71,7 +71,7 @@ I've been thinking about putting together a list of process injection techniques
 
 #### Seccomp Notifier
 
-* <https://github.com/outflanknl/seccomp-notify-injection> ⭐ 97 | 🐛 0 | 🌐 C | 📅 2025-12-09
+* <https://github.com/outflanknl/seccomp-notify-injection> ⭐ 98 | 🐛 0 | 🌐 C | 📅 2025-12-09
 * <https://www.outflank.nl/blog/2025/12/09/seccomp-notify-injection/>
 
 ## Process Injection
@@ -98,20 +98,20 @@ I've been thinking about putting together a list of process injection techniques
 
 #### Transacted Hollowing
 
-* <https://github.com/hasherezade/transacted_hollowing> ⭐ 608 | 🐛 2 | 🌐 C | 📅 2024-03-08
+* <https://github.com/hasherezade/transacted_hollowing> ⭐ 611 | 🐛 2 | 🌐 C | 📅 2024-03-08
 
 #### Process Doppelganging
 
-* <https://github.com/hasherezade/process_doppelganging> ⭐ 650 | 🐛 2 | 🌐 C | 📅 2022-08-30
+* <https://github.com/hasherezade/process_doppelganging> ⭐ 652 | 🐛 2 | 🌐 C | 📅 2022-08-30
 * <https://attack.mitre.org/techniques/T1055/013/>
 
 #### Process Herpaderping
 
-* <https://github.com/jxy-s/herpaderping> ⭐ 1,217 | 🐛 1 | 🌐 C++ | 📅 2023-07-05
+* <https://github.com/jxy-s/herpaderping> ⭐ 1,225 | 🐛 1 | 🌐 C++ | 📅 2023-07-05
 
 #### Process Ghosting
 
-* <https://github.com/hasherezade/process_ghosting> ⭐ 698 | 🐛 7 | 🌐 C | 📅 2024-03-11
+* <https://github.com/hasherezade/process_ghosting> ⭐ 700 | 🐛 7 | 🌐 C | 📅 2024-03-11
 
 #### Early Bird
 
@@ -128,16 +128,16 @@ I've been thinking about putting together a list of process injection techniques
 
 #### Early Cascade Injection
 
-* <https://github.com/Cracked5pider/earlycascade-injection> ⭐ 242 | 🐛 0 | 🌐 C++ | 📅 2024-11-07
+* <https://github.com/Cracked5pider/earlycascade-injection> ⭐ 243 | 🐛 0 | 🌐 C++ | 📅 2024-11-07
 * <https://www.outflank.nl/blog/2024/10/15/introducing-early-cascade-injection-from-windows-process-creation-to-stealthy-injection/>
 
 #### Kernel Callback Table Injection
 
-* <https://github.com/0xHossam/KernelCallbackTable-Injection-PoC> ⭐ 276 | 🐛 0 | 🌐 C | 📅 2024-10-31
+* <https://github.com/0xHossam/KernelCallbackTable-Injection-PoC> ⭐ 279 | 🐛 0 | 🌐 C | 📅 2024-10-31
 
 #### PichichiH0ll0wer - Split Hollowing
 
-* <https://github.com/itaymigdal/PichichiH0ll0wer> ⭐ 65 | 🐛 0 | 🌐 Nim | 📅 2025-07-22
+* <https://github.com/itaymigdal/PichichiH0ll0wer> ⭐ 66 | 🐛 0 | 🌐 Nim | 📅 2025-07-22
 
 ## Process Injection
 
@@ -156,7 +156,7 @@ I've been thinking about putting together a list of process injection techniques
 
 #### Reflective Dll Injection
 
-* <https://github.com/stephenfewer/ReflectiveDLLInjection> ⭐ 3,399 | 🐛 15 | 🌐 C | 📅 2022-09-03
+* <https://github.com/stephenfewer/ReflectiveDLLInjection> ⭐ 3,416 | 🐛 15 | 🌐 C | 📅 2022-09-03
 * <https://attack.mitre.org/techniques/T1055/001/>
 * <https://www.ired.team/offensive-security/code-injection-process-injection/reflective-dll-injection>
 
@@ -181,7 +181,7 @@ I've been thinking about putting together a list of process injection techniques
 
 #### Atom Bombing Injection
 
-* <https://github.com/BreakingMalwareResearch/atom-bombing> ⭐ 737 | 🐛 9 | 🌐 C++ | 📅 2020-10-07
+* <https://github.com/BreakingMalwareResearch/atom-bombing> ⭐ 738 | 🐛 9 | 🌐 C++ | 📅 2020-10-07
 
 #### Mocking jay Injection
 
@@ -199,7 +199,7 @@ I've been thinking about putting together a list of process injection techniques
 
 #### ThreadlessInject
 
-* <https://github.com/CCob/ThreadlessInject> ⭐ 829 | 🐛 1 | 🌐 C# | 📅 2024-09-04
+* <https://github.com/CCob/ThreadlessInject> ⭐ 832 | 🐛 1 | 🌐 C# | 📅 2024-09-04
 
 #### EPI
 
@@ -207,19 +207,19 @@ I've been thinking about putting together a list of process injection techniques
 
 #### DllNotification Injection
 
-* <https://github.com/Dec0ne/DllNotificationInjection> ⭐ 468 | 🐛 3 | 🌐 C++ | 📅 2023-08-23
+* <https://github.com/Dec0ne/DllNotificationInjection> ⭐ 472 | 🐛 3 | 🌐 C++ | 📅 2023-08-23
 
 #### D1rkInject
 
-* <https://github.com/TheD1rkMtr/D1rkInject> ⭐ 189 | 🐛 0 | 🌐 C++ | 📅 2023-08-02
+* <https://github.com/TheD1rkMtr/D1rkInject> ⭐ 188 | 🐛 0 | 🌐 C++ | 📅 2023-08-02
 
 #### NtQueueAPCThreadEx Gadget Injection
 
-* <https://github.com/LloydLabs/ntqueueapcthreadex-ntdll-gadget-injection> ⭐ 268 | 🐛 1 | 🌐 C | 📅 2023-04-29
+* <https://github.com/LloydLabs/ntqueueapcthreadex-ntdll-gadget-injection> ⭐ 267 | 🐛 1 | 🌐 C | 📅 2023-04-29
 
 #### Dirty-Vanity
 
-* <https://github.com/deepinstinct/Dirty-Vanity> ⭐ 680 | 🐛 1 | 🌐 C | 📅 2022-12-23
+* <https://github.com/deepinstinct/Dirty-Vanity> ⭐ 677 | 🐛 1 | 🌐 C | 📅 2022-12-23
 
 #### Function Stomping
 
@@ -235,11 +235,11 @@ I've been thinking about putting together a list of process injection techniques
 
 #### Ghost Injector
 
-* <https://github.com/woldann/GhostInjector> ⭐ 29 | 🐛 1 | 🌐 C | 📅 2025-12-01
+* <https://github.com/woldann/GhostInjector> ⭐ 30 | 🐛 1 | 🌐 C | 📅 2025-12-01
 
 #### Ghost Writing
 
-* <https://github.com/c0de90e7/GhostWriting> ⭐ 199 | 🐛 0 | 🌐 C | 📅 2018-03-26
+* <https://github.com/c0de90e7/GhostWriting> ⭐ 198 | 🐛 0 | 🌐 C | 📅 2018-03-26
 * <https://blog.sevagas.com/IMG/pdf/code_injection_series_part5.pdf>
 
 #### Ghost Writing 2
@@ -248,41 +248,41 @@ I've been thinking about putting together a list of process injection techniques
 
 #### Mapping Injection with Instrumentation Callback
 
-* <https://github.com/antonioCoco/Mapping-Injection> ⭐ 408 | 🐛 0 | 🌐 Assembly | 📅 2020-08-07
+* <https://github.com/antonioCoco/Mapping-Injection> ⭐ 410 | 🐛 0 | 🌐 Assembly | 📅 2020-08-07
 
 #### SetProcessInjection
 
-* <https://github.com/OtterHacker/SetProcessInjection> ⭐ 153 | 🐛 1 | 🌐 C | 📅 2023-10-02
+* <https://github.com/OtterHacker/SetProcessInjection> ⭐ 154 | 🐛 1 | 🌐 C | 📅 2023-10-02
 
 #### Pool Party Injection
 
-* <https://github.com/SafeBreach-Labs/PoolParty> ⭐ 1,291 | 🐛 2 | 🌐 C++ | 📅 2023-12-11
+* <https://github.com/SafeBreach-Labs/PoolParty> ⭐ 1,297 | 🐛 2 | 🌐 C++ | 📅 2023-12-11
 * <https://www.safebreach.com/blog/process-injection-using-windows-thread-pools>
 
 #### Thread Name Calling
 
-* <https://github.com/hasherezade/thread_namecalling> ⭐ 313 | 🐛 1 | 🌐 C | 📅 2025-04-18
+* <https://github.com/hasherezade/thread_namecalling> ⭐ 315 | 🐛 1 | 🌐 C | 📅 2025-04-18
 * <https://research.checkpoint.com/2024/thread-name-calling-using-thread-name-for-offense/>
 
 #### Waiting Thread Hijacking
 
-* <https://github.com/hasherezade/waiting_thread_hijacking> ⭐ 269 | 🐛 0 | 🌐 C | 📅 2025-08-31
+* <https://github.com/hasherezade/waiting_thread_hijacking> ⭐ 273 | 🐛 0 | 🌐 C | 📅 2025-08-31
 * <https://research.checkpoint.com/2025/waiting-thread-hijacking/>
 
 #### RedirectThread Context Injection
 
-* <https://github.com/Friends-Security/RedirectThread> ⭐ 210 | 🐛 2 | 🌐 C++ | 📅 2025-06-17
+* <https://github.com/Friends-Security/RedirectThread> ⭐ 209 | 🐛 2 | 🌐 C++ | 📅 2025-06-17
 * <https://blog.fndsec.net/2025/05/16/the-context-only-attack-surface/>
 
 #### Overwriting Loaded DLL EntryPoint
 
-* <https://github.com/RWXstoned/LdrShuffle> ⭐ 292 | 🐛 0 | 🌐 C++ | 📅 2025-06-04
+* <https://github.com/RWXstoned/LdrShuffle> ⭐ 293 | 🐛 0 | 🌐 C++ | 📅 2025-06-04
 
 #### Living Of The Process by g3tsyst3m
 
-* <https://github.com/g3tsyst3m/CodefromBlog/tree/main/2026-1-29-Living%20off%20the%20Process/LOTP_blog> ⭐ 127 | 🐛 0 | 🌐 Python | 📅 2026-11-25
+* <https://github.com/g3tsyst3m/CodefromBlog/tree/main/2026-1-29-Living%20off%20the%20Process/LOTP_blog> ⭐ 128 | 🐛 0 | 🌐 Python | 📅 2026-12-31
 * <https://g3tsyst3m.com/lotp/Living-off-the-Process/>
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-01._
